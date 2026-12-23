@@ -1,0 +1,7 @@
+data/raw/
+data/audio/
+rating/
+data/key.csv
+__pycache__/
+.ipynb_checkpoints/
+.env

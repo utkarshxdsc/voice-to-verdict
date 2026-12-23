@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <link rel="stylesheet" href="codexffmpeg-gyan-dev.css" type="text/css">
+      <link rel="icon" type="image/png" href="https://www.gyan.dev/favicon.png">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Inconsolata&family=Lato&family=Oswald:wght@300&family=Roboto+Condensed&display=swap" rel="stylesheet">
+      <title>Home - CODEX FFMPEG @ gyan.dev</title>
+      <link rel="canonical" href="https://www.gyan.dev/ffmpeg/" />
+   </head>
+   <body>
+      <header id="banner">
+         <div id="masthead">
+            <div class="site-emboss">gyan.dev</div>
+            <div class="site-title">CODEX FFMPEG</div>
+            <div class="site-emboss invisible">gyan.dev</div>
+         </div>
+         <div id="site-sections-bar">
+            <nav id="site-section-links">
+                <a href="https://www.gyan.dev/ffmpeg/"          >home</a>
+                <a href="https://www.gyan.dev/ffmpeg/builds/"   >builds</a>
+                <a href="https://www.gyan.dev/ffmpeg/resources/">resources</a>
+            </nav>
+         </div>
+      </header>
+      <div id="content-container">
+         <div id="sidebar" style="visibility: hidden;">
+            <div id="current-page-navigation">
+               <div id="navigation-header">
+                  <div class="navigation-title">Sections</div>
+               </div>
+               <div id="navigation-links">
+                  <div class="navigation-link" style="margin-top: -1rem;"> <a href="#">&#9650;</a> </div>
+                  <hr class="nav-divider" />
+               </div>
+            </div>
+            <div class="bmac-link"> <a href="https://www.buymeacoffee.com/gyan"><img src="https://www.gyan.dev/bmc-192.png" alt="Buy me a cuppa (or coffee)"></a> </div>
+         </div>
+      <main id="toc-container">
+
+        <div id="toc-body">
+
+          <div class="toc-header">
+            <div class="toc-title">Home</div>
+            <div class="toc-subtitle">&#2405; &#2768; &#2405;</div>
+          </div>
+
+          <div id="toc-content">
+
+            <div class="notice-main">
+                CODEX FFMPEG has <a href="https://www.gyan.dev/ffmpeg/resources/">resources</a> on features of <a href="https://www.ffmpeg.org/">FFmpeg</a>.<br /><br />
+                Windows builds available <a href="https://www.gyan.dev/ffmpeg/builds/">here</a>.<br />
+              <hr class="notice-divider" />
+                <a href="https://superuser.com/questions/tagged/ffmpeg">Super User</a> and <a href="https://www.reddit.com/r/ffmpeg/">ffmpeg</a> subreddit are recommended forums to get help with ffmpeg.
+              <hr class="notice-divider" />
+                I'm available for <strong>consulting</strong> on all matters ffmpeg.<br />
+                Email <em>ffmpeg</em> at this domain.
+            </div>
+
+          </div>
+
+        </div>
+
+      </main>
+
+    </div>
+
+    <footer id="site-footer">
+      <p>No personal information is solicited or stored by the site author.
+         All content is for educational purposes only. No liability for content in external links.
+         All files are provided as-is with no express or implied warranty.
+         This site makes use of Google Web Fonts. See <a rel="external" href="https://www.google.com/policies/privacy/">Google Privacy Policy</a>.
+         Many thanks to our host <a rel="external" href="https://www.nearlyfreespeech.net/">NearlyFreeSpeech.NET</a>.</p>
+      <p class="copyright">© Gyan Doshi. Licensed under <a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">
+          <img alt="Creative Commons License" style="display: inline-block; border-width:0; margin: 0px 10px;" src="https://i.creativecommons.org/l/by-nc-nd/4.0/88x31.png" />
+        </a>
+      </p>
+    </footer>
+
+  </body>
+
+</html>
