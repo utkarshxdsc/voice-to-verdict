@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+node_modules/
+# recordings stay on your laptop
+data/raw/
+data/audio/
+data/rater_packs/
+data/rater_key.csv
+*.wav
+*.m4a

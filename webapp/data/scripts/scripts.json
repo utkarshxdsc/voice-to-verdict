@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "question": "What's the greatest Formula 1 race ever, and why?",
+    "strong": "My pick for the greatest Formula 1 race is the 2021 Abu Dhabi Grand Prix, for one reason: the whole championship was decided on the final lap. Hamilton led almost the entire race, then a late safety car bunched the field. Verstappen pitted for fresh soft tyres, restarted right behind him, and passed him on the last lap to win the title. I rank it first because it combined strategy, tyre choice and a last-lap overtake. Whatever you think of the decisions, nobody could look away.",
+    "weak": "I think the best race is one of the old ones. There was a lot of action and a lot of overtaking, and the cars were really fast. It was exciting to watch and the drivers did a great job. Some people like other races more, but I really enjoyed it. It was just a great race overall and I would watch it again."
+  },
+  {
+    "id": 2,
+    "question": "What's the best movie ending, and why?",
+    "strong": "My pick for the best movie ending is Inception, because the final shot leaves one question open on purpose. Cobb finally gets home to his kids, which is the goal of the whole film. He spins the top, but he doesn't wait to see if it falls and walks away. The camera stays on the top, and it wobbles right before the cut. I rank it first because it answers the emotional question and leaves the intellectual one open. It has people arguing about it years later.",
+    "weak": "I think the best ending is from one of my favourite movies. It was really good and a lot of people liked it. The story came together at the end and it felt right. I will not say too much so I do not spoil it, but it is a great ending. I watched it many times and I liked it every time. It is just a really good movie overall."
+  },
+  {
+    "id": 3,
+    "question": "How does tyre strategy work in Formula 1?",
+    "strong": "Tyre strategy in Formula 1 is a trade between grip and durability. Pirelli brings three dry compounds to each race: soft, medium and hard. Softs are the fastest but wear out quickly, and hards are slower but last much longer. In a dry race every driver has to use at least two different compounds, so everyone stops at least once. A pit stop costs roughly twenty seconds, so teams time it carefully. The classic move is the undercut: you pit first, use the fresh tyres to set faster laps, and come out ahead when your rival stops.",
+    "weak": "Tyre strategy is a very important part of Formula 1. The teams have to think about which tyres to use and when to change them. Different tyres behave in different ways, so it can get complicated. If the team makes a good decision the driver does well, and if not it can go badly. Pit stops also matter a lot. Overall, strategy can decide who wins the race."
+  },
+  {
+    "id": 4,
+    "question": "How does time dilation work in the movie Interstellar?",
+    "strong": "Time dilation in Interstellar means time runs slower where gravity is stronger. The clearest example is Miller's planet, which orbits very close to a giant black hole called Gargantua. Because gravity there is so intense, one hour on the surface equals seven years back on Earth. The crew plans a quick visit, but a huge wave delays them. When they get back to the ship, about twenty-three years have passed, and Romilly, who stayed behind, has visibly aged. This comes from Einstein's general relativity, and it is real physics, although the film uses an extreme case.",
+    "weak": "Time dilation in Interstellar is about how time works differently in space. It is a complicated idea that comes from physics. In the movie, time moves at a different speed for different characters, and that causes problems for them. It is confusing at first, but it makes sense when you watch it. I think it is one of the most interesting parts of the film, and it makes the story emotional."
+  },
+  {
+    "id": 5,
+    "question": "Who is the greatest Formula 1 driver of all time, and why?",
+    "strong": "My pick for the greatest Formula 1 driver is Michael Schumacher, because of how long he stayed on top. He won seven world championships, including five in a row with Ferrari from 2000 to 2004. He retired with ninety-one race wins, which was the record at the time. In 2002 he finished every single race on the podium. What sets him apart for me is that Ferrari had gone twenty-one years without a drivers' title before he won it for them in 2000. He helped rebuild that team and then dominated with it.",
+    "weak": "I think the greatest driver is one of the famous champions. He won a lot of races and many championships, and he was very fast. A lot of fans agree that he is one of the best. There are other great drivers too, so it is hard to compare different eras. But for me he is the greatest, because he was always exciting to watch and he never gave up."
+  },
+  {
+    "id": 6,
+    "question": "Who is the best movie villain, and why?",
+    "strong": "My pick for the best movie villain is the Joker in The Dark Knight, played by Heath Ledger. What makes him frightening is that he does not want money or power. He burns a huge pile of cash to prove it. He wants to show that anyone will break their rules under pressure. He also gives two different stories about his scars, so you never learn where he came from. And in a way he wins, because he turns Harvey Dent, the city's hero, into a killer. Ledger won an Oscar for the role.",
+    "weak": "I think the best villain is from a superhero movie. He was really scary and the actor did an amazing job. Every time he was on screen it was interesting, and he had some great scenes. A villain should be a strong character, and he was. Many people say he is one of the best villains ever. I agree with them, because I still remember him after watching the movie."
+  }
+]

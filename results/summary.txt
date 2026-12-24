@@ -1,5 +1,6 @@
 Fluent minus Disfluent, same script (mean, 95% bootstrap CI, Wilcoxon p):
 llm_total                   0.22  [-0.08, 0.53]  p=0.227
+human_total                -0.75  [-1.58, 0.00]  p=0.098
 filler_count_default       -0.08  [-0.25, 0.00]  p=1.000
 filler_count_prompted      -3.58  [-4.83, -2.33]  p=0.002
 pause_ratio                -0.09  [-0.12, -0.06]  p=0.001
@@ -9,10 +10,15 @@ pitch_std_st               -0.21  [-0.47, 0.03]  p=0.151
 rms_cv                     -0.03  [-0.05, -0.01]  p=0.010
 
 Content check (strong vs weak):
-         llm_total
-content           
-S            14.42
-W             7.03
+         llm_total  human_total
+content                        
+S            14.42        12.08
+W             7.03        12.00
+
+Human vs AI Spearman: 0.03
+Rater agreement (structure) weighted kappa: 0.44
+Rater agreement (specificity) weighted kappa: 0.47
+Rater agreement (relevance) weighted kappa: 0.12
 
 Fillers kept by Whisper in disfluent clips (default vs prompted):
 filler_count_default     0.1

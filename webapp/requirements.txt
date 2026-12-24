@@ -1,0 +1,14 @@
+faster-whisper
+librosa
+soundfile
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+jiwer
+ipykernel
+imageio-ffmpeg
+fastapi
+uvicorn
+python-multipart
