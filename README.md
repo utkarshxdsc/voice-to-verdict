@@ -82,10 +82,8 @@ Fluent minus disfluent, same words. Scores are the sum of three 1–5 ratings (3
 
 Record an answer in the browser and get the transcript (fillers highlighted), content scores, delivery measures and a spectrogram.
 
-**60-second demo:** two answers to the same question, one fluent and one with "um/uh" and long pauses. The delivery numbers change clearly while the content score barely moves, because the scorer only reads the words.
-
-<!-- DEMO VIDEO: paste the uploaded video link on its own line below this comment, then delete this comment. -->
-
+**DEMO:** two answers to the same question, one fluent and one with "um/uh" and long pauses. The delivery numbers change clearly while the content score barely moves, because the scorer only reads the words.
+https://github.com/user-attachments/assets/f255ffc2-904a-4ea4-92ff-5ef29c86e2f1
 <p align="center">
   <img src="results/webapp1.png" width="46%" alt="Transcript and content scores">
   <img src="results/webapp2.png" width="46%" alt="Delivery measures and spectrogram">
@@ -127,5 +125,3 @@ Recordings and rating sheets stay off GitHub (`.gitignore`). API keys live in `.
 ## AI tools and what I checked by hand
 
 I used Claude to help plan the study, write and debug code, and draft the scripts and this README. I recorded all audio myself, ran every step on my own machine, listened to clips against the answer key to confirm the labels, read transcripts next to the scripts, and checked the numbers above against `results/summary.txt`.
-
-<!-- Edit the sentence above so it states exactly what is true for you. -->
